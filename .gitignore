@@ -223,11 +223,15 @@ __marimo__/
 .streamlit/secrets.toml
 
 # datasets
-export_1/*
+export_1/
 Datasets/
 *.zip
 *.xlsx
 *.csv
 *.txt
-faiss_ckpt/*
-faiss_db/*
+faiss_ckpt/
+faiss_db/
+*.npz
+*.jsonl
+*.json
+Submit/
